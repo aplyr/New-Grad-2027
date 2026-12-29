@@ -2,36 +2,176 @@
  "version": 1,
  "slug": "new-grad-2027",
  "open": {
-  "rochesterregional.org::safety and security officer trainee newark wayne community hospital security full time evenings nights weekends as required": {
-   "id": "f1885766771a",
-   "company": "Rochester Regional Health",
-   "companyUrl": "https://aplyr.ai/companies/rochesterregional?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Safety and Security Officer Trainee - Newark-Wayne Community Hospital, Security (Full-Time, Evenings/Nights, Weekends as required)",
+  "globalfoundries.com::cpu ip design engineer 2027 new college graduate": {
+   "id": "e98e6c5fe78a",
+   "company": "GlobalFoundries",
+   "companyUrl": "https://aplyr.ai/companies/globalfoundries?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "CPU IP Design Engineer (2027 New College Graduate)",
    "locations": [
-    "Newark-Wayne Community Hospital"
+    "USA - California - Santa Clara"
+   ],
+   "level": "New grad",
+   "section": "hw",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T20:42:19.000Z",
+   "url": "https://aplyr.ai/jobs/e98e6c5fe78a/cpu-ip-design-engineer-2027-new-college-graduate?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "amentum.com::lms administrator i": {
+   "id": "78ce70dbea9d",
+   "company": "Amentum",
+   "companyUrl": "https://aplyr.ai/companies/amentum?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "LMS Administrator I",
+   "locations": [
+    "US-MD-Hanover"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T02:15:10.000Z",
+   "url": "https://aplyr.ai/jobs/78ce70dbea9d/lms-administrator-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "microsoft.com::security researcher": {
+   "id": "79549f8df2dd",
+   "company": "Microsoft",
+   "companyUrl": "https://aplyr.ai/companies/microsoft?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Security Researcher",
+   "locations": [
+    "United States, Washington, Redmond"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T06:32:50.000Z",
+   "pay": "$102.1k–$219.2k/yr",
+   "url": "https://aplyr.ai/jobs/79549f8df2dd/security-researcher?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "concentrix.com::junior cyber investigator": {
+   "id": "fedba4ba071f",
+   "company": "Concentrix",
+   "companyUrl": "https://aplyr.ai/companies/concentrix?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Junior Cyber Investigator",
+   "locations": [
+    "USA, IA, Work-at-Home"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T00:39:09.000Z",
+   "url": "https://aplyr.ai/jobs/fedba4ba071f/junior-cyber-investigator?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-24"
+  },
+  "spacex.com::materials engineer starlink": {
+   "id": "73d01646ada8",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Materials Engineer (Starlink)",
+   "locations": [
+    "Redmond, WA",
+    "Bastrop, TX"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T07:30:56.000Z",
+   "pay": "$115k–$165k/yr",
+   "url": "https://aplyr.ai/jobs/73d01646ada8/materials-engineer-starlink?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10"
+  },
+  "zendesk.com::junior forward deployed engineer": {
+   "id": "dd2d992ac0d3",
+   "company": "Zendesk",
+   "companyUrl": "https://aplyr.ai/companies/zendesk?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Junior Forward Deployed Engineer",
+   "locations": [
+    "Remote, Texas",
+    "Remote, California",
+    "Remote, Illinois",
+    "Remote, New York",
+    "Remote, Wisconsin"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T18:15:14.000Z",
+   "pay": "$168k–$252k/yr",
+   "url": "https://aplyr.ai/jobs/dd2d992ac0d3/junior-forward-deployed-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "kla.com::semiconductor field service engineer": {
+   "id": "6db513e2c036",
+   "company": "KLA Corporation",
+   "companyUrl": "https://aplyr.ai/companies/kla?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Semiconductor Field Service Engineer",
+   "locations": [
+    "Hillsboro, OR",
+    "Boise, ID"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T18:52:58.000Z",
+   "pay": "$25.15–$42.75/hr",
+   "url": "https://aplyr.ai/jobs/6db513e2c036/semiconductor-field-service-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10"
+  },
+  "jll.com::business analyst": {
+   "id": "030642afde41",
+   "company": "JLL",
+   "companyUrl": "https://aplyr.ai/companies/jll?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Business Analyst",
+   "locations": [
+    "New York, NY"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T18:27:10.000Z",
+   "pay": "$62k–$65k/yr",
+   "url": "https://aplyr.ai/jobs/030642afde41/business-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "sanofi.com::qc analyst": {
+   "id": "4327cf53c77b",
+   "company": "Sanofi",
+   "companyUrl": "https://aplyr.ai/companies/sanofi?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "QC Analyst",
+   "locations": [
+    "Swiftwater, PA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-29",
+   "added": "2026-12-29T05:48:43.000Z",
+   "pay": "$24–$32/hr",
+   "url": "https://aplyr.ai/jobs/4327cf53c77b/qc-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "mgmresorts.com::armed security officer mgm national harbor": {
+   "id": "dfebba8a5461",
+   "company": "MGM Resorts",
+   "companyUrl": "https://aplyr.ai/companies/mgmresorts?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Armed Security Officer - MGM National Harbor",
+   "locations": [
+    "Property - MGM National Harbor"
    ],
    "level": "Junior",
    "section": "swe",
    "posted": "2026-12-28",
-   "added": "2026-12-28T23:14:30.000Z",
-   "url": "https://aplyr.ai/jobs/f1885766771a/safety-and-security-officer-trainee-newark-wayne-community-hospital-security-ful?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-12-28"
-  },
-  "spglobal.com::impact graduate product": {
-   "id": "5b4b5a85eed7",
-   "company": "S&P Global",
-   "companyUrl": "https://aplyr.ai/companies/spglobal?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "IMPACT Graduate - Product",
-   "locations": [
-    "US - TX - HOUSTON"
-   ],
-   "level": "New grad",
-   "section": "pm",
-   "posted": "2026-12-28",
    "added": "2026-12-28T22:51:49.000Z",
-   "url": "https://aplyr.ai/jobs/5b4b5a85eed7/impact-graduate-product?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-28"
+   "url": "https://aplyr.ai/jobs/dfebba8a5461/armed-security-officer-mgm-national-harbor?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
   },
   "gehealthcare.com::associate global product manager photon counting ct pcct": {
    "id": "500a09f81005",
@@ -79,6 +219,38 @@
    "url": "https://aplyr.ai/jobs/ee4cbe2a5f93/public-safety-security-officer-i-unarmed-atrium-health-stanly-ft-nights?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-12-28"
   },
+  "advocatehealth.com::service desk analyst i": {
+   "id": "a957813e0f6d",
+   "company": "Advocate Aurora Health",
+   "companyUrl": "https://aplyr.ai/companies/advocatehealth?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Service Desk Analyst I",
+   "locations": [
+    "AAO Oak Brook - 2025 Windsor Dr"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-28T22:34:20.000Z",
+   "url": "https://aplyr.ai/jobs/a957813e0f6d/service-desk-analyst-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "spacex.com::launch engineer control flight operations falcon launch ops": {
+   "id": "d95498fb8d24",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Launch Engineer, Control & Flight Operations (Falcon Launch Ops)",
+   "locations": [
+    "Cape Canaveral, FL",
+    "Vandenberg, CA"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T07:30:56.000Z",
+   "url": "https://aplyr.ai/jobs/d95498fb8d24/launch-engineer-control-flight-operations-falcon-launch-ops?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-09"
+  },
   "gd.com::cybersecurity analyst": {
    "id": "d6c96cb73b39",
    "company": "General Dynamics IT",
@@ -95,6 +267,345 @@
    "url": "https://aplyr.ai/jobs/d6c96cb73b39/cybersecurity-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-24"
+  },
+  "spacex.com::dft engineer silicon engineering": {
+   "id": "b70b97ff8ee4",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "DFT Engineer (Silicon Engineering)",
+   "locations": [
+    "Austin, TX"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T07:30:56.000Z",
+   "url": "https://aplyr.ai/jobs/b70b97ff8ee4/dft-engineer-silicon-engineering?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "accorhotels-group.com::overnight security agent": {
+   "id": "b419d454c080",
+   "company": "All Accor",
+   "companyUrl": "https://aplyr.ai/companies/accorhotels-group?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Overnight Security Agent",
+   "locations": [
+    "Sonoma"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T10:15:56.000Z",
+   "pay": "$30/hr",
+   "url": "https://aplyr.ai/jobs/b419d454c080/overnight-security-agent?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "spacex.com::fire protection engineer": {
+   "id": "db8a2b3e7b27",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Fire Protection Engineer",
+   "locations": [
+    "Hawthorne, CA"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T07:30:56.000Z",
+   "pay": "$110k–$160k/yr",
+   "url": "https://aplyr.ai/jobs/db8a2b3e7b27/fire-protection-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10"
+  },
+  "spacex.com::electrical engineer facilities": {
+   "id": "554fc192cefd",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Electrical Engineer (Facilities)",
+   "locations": [
+    "Hawthorne, CA"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T07:30:56.000Z",
+   "pay": "$115k–$170k/yr",
+   "url": "https://aplyr.ai/jobs/554fc192cefd/electrical-engineer-facilities?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10"
+  },
+  "spacex.com::automation controls engineer facilities": {
+   "id": "2ef8b841d9b1",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Automation & Controls Engineer (Facilities)",
+   "locations": [
+    "Hawthorne, CA"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T07:30:56.000Z",
+   "pay": "$110k–$160k/yr",
+   "url": "https://aplyr.ai/jobs/2ef8b841d9b1/automation-controls-engineer-facilities?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10"
+  },
+  "verkada.com::backend engineer intercom": {
+   "id": "73758c70ff1b",
+   "company": "Verkada",
+   "companyUrl": "https://aplyr.ai/companies/verkada?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Backend Engineer - Intercom",
+   "locations": [
+    "San Mateo, CA United States"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T08:00:13.000Z",
+   "pay": "$125k–$160k/yr",
+   "url": "https://aplyr.ai/jobs/73758c70ff1b/backend-engineer-intercom?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "flagshippioneering.com::scientist i ii computational protein design": {
+   "id": "898f35885c94",
+   "company": "Flagship Pioneering",
+   "companyUrl": "https://aplyr.ai/companies/flagshippioneering?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Scientist I/II, Computational Protein Design",
+   "locations": [
+    "Somerville, MA USA"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T06:00:34.000Z",
+   "pay": "$132k–$209k/yr",
+   "url": "https://aplyr.ai/jobs/898f35885c94/scientist-iii-computational-protein-design?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "spacex.com::manufacturing engineer materials management starlink": {
+   "id": "5719d6e91974",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Manufacturing Engineer, Materials Management (Starlink)",
+   "locations": [
+    "Bastrop, TX"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T07:30:56.000Z",
+   "url": "https://aplyr.ai/jobs/5719d6e91974/manufacturing-engineer-materials-management-starlink?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "comstock.com::security officer sun thurs 11pm 7am": {
+   "id": "90671e104eef",
+   "company": "Comstock Companies",
+   "companyUrl": "https://aplyr.ai/companies/comstock?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Security Officer Sun-Thurs 11pm-7am",
+   "locations": [
+    "Ashburn, VA"
+   ],
+   "remote": true,
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T05:30:20.000Z",
+   "url": "https://aplyr.ai/jobs/90671e104eef/security-officer-sun-thurs-11pm-7am?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "judi.health::underwriting data analyst": {
+   "id": "b7c90be97279",
+   "company": "Judi Health",
+   "companyUrl": "https://aplyr.ai/companies/judi?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Underwriting Data Analyst",
+   "locations": [
+    "Charlotte, North Carolina",
+    "Denver, Colorado",
+    "New York, New York"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T04:20:31.000Z",
+   "pay": "$63.2k–$95k/yr",
+   "url": "https://aplyr.ai/jobs/b7c90be97279/underwriting-data-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "comstock.com::security officer mon fri 3pm 11pm": {
+   "id": "f8cf73a13785",
+   "company": "Comstock Companies",
+   "companyUrl": "https://aplyr.ai/companies/comstock?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Security Officer Mon-Fri 3pm-11pm",
+   "locations": [
+    "Ashburn, VA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T05:30:20.000Z",
+   "url": "https://aplyr.ai/jobs/f8cf73a13785/security-officer-mon-fri-3pm-11pm?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "gtigrows.com::asset protection specialist part time": {
+   "id": "9aad2be65933",
+   "company": "Green Thumb Industries (RISE Dispensaries)",
+   "companyUrl": "https://aplyr.ai/companies/gtigrows?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Asset Protection Specialist (Part Time)",
+   "locations": [
+    "Philadelphia, Pennsylvania",
+    "Bethesda, Maryland",
+    "Silver Spring, Maryland",
+    "Pasadena, California",
+    "Hanover, Pennsylvania",
+    "Lancaster, Pennsylvania",
+    "Reno, Nevada"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T06:00:34.000Z",
+   "url": "https://aplyr.ai/jobs/9aad2be65933/asset-protection-specialist-part-time?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-11-09"
+  },
+  "lockheedmartin.com::flight test control engineer early career": {
+   "id": "be1d2f67f98b",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Flight Test Control Engineer - Early Career",
+   "locations": [
+    "Fort Worth, TX"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T11:33:37.000Z",
+   "pay": "$70.5k–$130.9k/yr",
+   "url": "https://aplyr.ai/jobs/be1d2f67f98b/flight-test-control-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "northropgrumman.com::2027 associate engineer aeronautical engineer aeronautical": {
+   "id": "4d5a5435a937",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "2027 Associate Engineer Aeronautical / Engineer Aeronautical",
+   "locations": [
+    "United States-California-Palmdale",
+    "United States-California-San Diego",
+    "United States-California-Edwards AFB",
+    "United States-California-El Segundo",
+    "United States-California-Mojave",
+    "United States-California-Redondo Beach"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T08:01:50.000Z",
+   "pay": "$78.5k–$141.5k/yr",
+   "url": "https://aplyr.ai/jobs/4d5a5435a937/2027-associate-engineer-aeronautical-engineer-aeronautical?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "northropgrumman.com::2027 associate engineer electrical engineer electrical": {
+   "id": "c8a3d9f2cd6e",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "2027 Associate Engineer Electrical / Engineer Electrical",
+   "locations": [
+    "United States-California-Palmdale",
+    "United States-California-San Diego",
+    "United States-California-Edwards AFB",
+    "United States-California-El Segundo",
+    "United States-California-Mojave",
+    "United States-California-Redondo Beach"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T08:01:50.000Z",
+   "pay": "$78.5k–$141.5k/yr",
+   "url": "https://aplyr.ai/jobs/c8a3d9f2cd6e/2027-associate-engineer-electrical-engineer-electrical?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "northropgrumman.com::2027 engineer systems modeling simulation level 1 2": {
+   "id": "d08b0f79d29d",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "2027 Engineer Systems Modeling Simulation (Level 1/2)",
+   "locations": [
+    "United States-California-Palmdale",
+    "United States-California-San Diego",
+    "United States-California-Edwards AFB",
+    "United States-California-El Segundo",
+    "United States-Oklahoma-Oklahoma City",
+    "United States-California-Redondo Beach"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T08:01:50.000Z",
+   "pay": "$78.5k–$141.5k/yr",
+   "url": "https://aplyr.ai/jobs/d08b0f79d29d/2027-engineer-systems-modeling-simulation-level-12?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "northropgrumman.com::2027 associate engineer product support engineer product support": {
+   "id": "71f45401c796",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "2027 Associate Engineer Product Support / Engineer Product Support",
+   "locations": [
+    "United States-California-Palmdale",
+    "United States-California-San Diego",
+    "United States-California-Edwards AFB",
+    "United States-California-El Segundo",
+    "United States-California-Redondo Beach"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T08:01:50.000Z",
+   "pay": "$71.5k–$128.5k/yr",
+   "url": "https://aplyr.ai/jobs/71f45401c796/2027-associate-engineer-product-support-engineer-product-support?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "imegcorp.com::electrical engineering new graduate new york ny": {
+   "id": "3b226d18fcf9",
+   "company": "IMEG",
+   "companyUrl": "https://aplyr.ai/companies/imegcorp?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Electrical Engineering New Graduate | New York, NY",
+   "locations": [
+    "Manhattan | Broadway"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T00:26:53.000Z",
+   "pay": "$85k–$89k/yr",
+   "url": "https://aplyr.ai/jobs/3b226d18fcf9/electrical-engineering-new-graduate-new-york-ny?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "spglobal.com::impact graduate product": {
+   "id": "5b4b5a85eed7",
+   "company": "S&P Global",
+   "companyUrl": "https://aplyr.ai/companies/spglobal?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "IMPACT Graduate - Product",
+   "locations": [
+    "US - TX - HOUSTON"
+   ],
+   "level": "New grad",
+   "section": "pm",
+   "posted": "2026-12-28",
+   "added": "2026-12-28T22:51:49.000Z",
+   "url": "https://aplyr.ai/jobs/5b4b5a85eed7/impact-graduate-product?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-28"
   },
   "fourseasons.com::engineer 3 entry level": {
    "id": "60c097a34ec1",
@@ -131,6 +642,109 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-28"
   },
+  "northropgrumman.com::2027 associate engineer systems engineer systems": {
+   "id": "810dbe53f44e",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "2027 Associate Engineer Systems / Engineer Systems",
+   "locations": [
+    "United States-California-Palmdale",
+    "United States-California-San Diego",
+    "United States-California-Edwards AFB",
+    "United States-California-El Segundo",
+    "United States-California-Redondo Beach"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T08:01:50.000Z",
+   "pay": "$78.5k–$141.5k/yr",
+   "url": "https://aplyr.ai/jobs/810dbe53f44e/2027-associate-engineer-systems-engineer-systems?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "yulista.com::junior business analyst": {
+   "id": "df11f6d316b6",
+   "company": "Yulista",
+   "companyUrl": "https://aplyr.ai/companies/yulista?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Junior Business Analyst",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T02:46:25.000Z",
+   "url": "https://aplyr.ai/jobs/df11f6d316b6/junior-business-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "vbgov.com::crime analyst i real time crime center": {
+   "id": "28f2f24692f1",
+   "company": "City of Virginia Beach",
+   "companyUrl": "https://aplyr.ai/companies/vbgov?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Crime Analyst I-Real Time Crime Center",
+   "locations": [
+    "Municipal Center Bldg 11-POL HQ"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T01:54:56.000Z",
+   "pay": "$57,304–$98,467/yr",
+   "url": "https://aplyr.ai/jobs/28f2f24692f1/crime-analyst-i-real-time-crime-center?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "ibc.com::developer i": {
+   "id": "32d2b0a37850",
+   "company": "IBC Bank",
+   "companyUrl": "https://aplyr.ai/companies/ibc?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Developer I",
+   "locations": [
+    "San Antonio, TX"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T01:43:59.000Z",
+   "url": "https://aplyr.ai/jobs/32d2b0a37850/developer-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "cdw.com::configurations tech level i": {
+   "id": "74f690afff8e",
+   "company": "CDW Corporation",
+   "companyUrl": "https://aplyr.ai/companies/cdw?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Configurations Tech Level I",
+   "locations": [
+    "Vernon Hills / 200 - IL",
+    "Las Vegas - NV"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T01:43:59.000Z",
+   "pay": "$21/hr",
+   "url": "https://aplyr.ai/jobs/74f690afff8e/configurations-tech-level-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "prim.com::hris analyst i": {
+   "id": "059a26631780",
+   "company": "Primoris Services",
+   "companyUrl": "https://aplyr.ai/companies/prim?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "HRIS Analyst I",
+   "locations": [
+    "Louisiana"
+   ],
+   "remote": true,
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T00:10:33.000Z",
+   "url": "https://aplyr.ai/jobs/059a26631780/hris-analyst-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
   "wvumedicine.org::associate systems analyst": {
    "id": "aa9314f4c624",
    "company": "WVU Medicine",
@@ -163,6 +777,285 @@
    "url": "https://aplyr.ai/jobs/d4c5a2bd97a2/workday-associate-analyst-data-integrity?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-28"
+  },
+  "accenture.com::support engineer 6627109": {
+   "id": "8d49faee7d30",
+   "company": "Accenture",
+   "companyUrl": "https://aplyr.ai/companies/accenture?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Support Engineer 6627109",
+   "locations": [
+    "TN - Memphis"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T18:37:33.000Z",
+   "pay": "$28–$32/hr",
+   "url": "https://aplyr.ai/jobs/8d49faee7d30/support-engineer-6627109?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "agilent.com::manufacturing engineer": {
+   "id": "b6b1af43bb0b",
+   "company": "Agilent Technologies",
+   "companyUrl": "https://aplyr.ai/companies/agilent?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Manufacturing Engineer",
+   "locations": [
+    "US-CA-Folsom"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T06:02:34.000Z",
+   "pay": "$90,051–$140,705/yr",
+   "url": "https://aplyr.ai/jobs/b6b1af43bb0b/manufacturing-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "paypal.com::software engineer": {
+   "id": "39b6bd9ccc2f",
+   "company": "PayPal",
+   "companyUrl": "https://aplyr.ai/companies/paypal?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Software Engineer",
+   "locations": [
+    "Chicago, Illinois"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T05:48:43.000Z",
+   "pay": "$106k–$157.3k/yr",
+   "url": "https://aplyr.ai/jobs/39b6bd9ccc2f/software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "ally.com::analyst data analytics": {
+   "id": "534396d07f0e",
+   "company": "Ally Financial",
+   "companyUrl": "https://aplyr.ai/companies/ally?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Analyst - Data Analytics",
+   "locations": [
+    "Detroit, MI",
+    "Charlotte, NC"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T02:46:25.000Z",
+   "pay": "$65k–$115k/yr",
+   "url": "https://aplyr.ai/jobs/534396d07f0e/analyst-data-analytics?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "solvenergy.com::epc project engineer cleburne tx": {
+   "id": "0669c6987c49",
+   "company": "SOLV Energy",
+   "companyUrl": "https://aplyr.ai/companies/solvenergy?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "EPC Project Engineer (Cleburne, TX)",
+   "locations": [
+    "Cleburn, TX"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T02:46:25.000Z",
+   "pay": "$72k–$90k/yr",
+   "url": "https://aplyr.ai/jobs/0669c6987c49/epc-project-engineer-cleburne-tx?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-18"
+  },
+  "flir.com::manufacturing engineer": {
+   "id": "6aac49a786c8",
+   "company": "Teledyne FLIR",
+   "companyUrl": "https://aplyr.ai/companies/flir?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Manufacturing Engineer",
+   "locations": [
+    "US - Woodridge, IL"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T02:46:25.000Z",
+   "url": "https://aplyr.ai/jobs/6aac49a786c8/manufacturing-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "firstSeen": "2026-12-29"
+  },
+  "flir.com::process development engineer": {
+   "id": "72bab931b648",
+   "company": "Teledyne FLIR",
+   "companyUrl": "https://aplyr.ai/companies/flir?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Process Development Engineer",
+   "locations": [
+    "US - Mountain View, CA"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T02:46:25.000Z",
+   "pay": "$90.8k–$121.1k/yr",
+   "url": "https://aplyr.ai/jobs/72bab931b648/process-development-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "owensborohealth.org::trauma data analyst": {
+   "id": "ecb6562e4072",
+   "company": "Owensboro Health",
+   "companyUrl": "https://aplyr.ai/companies/owensborohealth?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Trauma Data Analyst",
+   "locations": [
+    "Owensboro Health Regional Hospital - Owensboro, KY"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T02:26:02.000Z",
+   "url": "https://aplyr.ai/jobs/ecb6562e4072/trauma-data-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "reliaquest.com::technical support analyst": {
+   "id": "da9abf281646",
+   "company": "ReliaQuest",
+   "companyUrl": "https://aplyr.ai/companies/reliaquest?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Technical Support Analyst",
+   "locations": [
+    "Tampa, FL"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T02:15:10.000Z",
+   "url": "https://aplyr.ai/jobs/da9abf281646/technical-support-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "oregonstate.edu::analyst programmer new student onboarding systems analyst": {
+   "id": "dc5a2c1cdfb9",
+   "company": "Oregon State University",
+   "companyUrl": "https://aplyr.ai/companies/oregonstate?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Analyst Programmer: New Student Onboarding Systems Analyst",
+   "locations": [
+    "Corvallis (Main Campus)"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T01:43:59.000Z",
+   "pay": "$68,116–$126,418/yr",
+   "url": "https://aplyr.ai/jobs/dc5a2c1cdfb9/analyst-programmer-new-student-onboarding-systems-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "ufpi.com::quality control": {
+   "id": "c82b813c3da1",
+   "company": "UFP Industries",
+   "companyUrl": "https://aplyr.ai/companies/ufpi?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Quality Control",
+   "locations": [
+    "Prairie Du Chien, WI",
+    "Selma, AL"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T01:10:56.000Z",
+   "url": "https://aplyr.ai/jobs/c82b813c3da1/quality-control?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-28"
+  },
+  "stvinc.com::project engineer": {
+   "id": "b42e39f19239",
+   "company": "STV",
+   "companyUrl": "https://aplyr.ai/companies/stvinc?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Project Engineer",
+   "locations": [
+    "Empire State Building, New York, New York"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T00:47:43.000Z",
+   "pay": "$77,896–$89,024/yr",
+   "url": "https://aplyr.ai/jobs/b42e39f19239/project-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
+  "saintfrancis.com::epic application analyst him": {
+   "id": "91012a050345",
+   "company": "Saint Francis Health System",
+   "companyUrl": "https://aplyr.ai/companies/saintfrancis?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Epic Application Analyst - HIM",
+   "locations": [
+    "Remote - OK"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T00:26:53.000Z",
+   "url": "https://aplyr.ai/jobs/91012a050345/epic-application-analyst-him?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "viniksportsgroup.com::security officer": {
+   "id": "80f851366318",
+   "company": "Vinik Sports Group",
+   "companyUrl": "https://aplyr.ai/companies/viniksportsgroup?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Security Officer",
+   "locations": [
+    "Benchmark International Arena"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T00:03:18.000Z",
+   "url": "https://aplyr.ai/jobs/80f851366318/security-officer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "waynefarms.com::qa operator 2nd shift": {
+   "id": "bb6529d1ef40",
+   "company": "Wayne-Sanderson Farms",
+   "companyUrl": "https://aplyr.ai/companies/waynefarms?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "QA Operator 2nd Shift",
+   "locations": [
+    "Mississippi - Hazlehurst Plant"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-29T00:03:18.000Z",
+   "url": "https://aplyr.ai/jobs/bb6529d1ef40/qa-operator-2nd-shift?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "resound.com::consumer tech support specialist remote": {
+   "id": "f72f384144c2",
+   "company": "ReSound",
+   "companyUrl": "https://aplyr.ai/companies/resound?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Consumer Tech Support Specialist - Remote",
+   "locations": [
+    "MN, Shakopee"
+   ],
+   "remote": true,
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-28T23:39:44.000Z",
+   "pay": "$22–$24/hr",
+   "url": "https://aplyr.ai/jobs/f72f384144c2/consumer-tech-support-specialist-remote?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
+  "inmar.com::1st shift security officer": {
+   "id": "44f7f4761f1b",
+   "company": "Inmar Intelligence",
+   "companyUrl": "https://aplyr.ai/companies/inmar?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "1st Shift Security Officer",
+   "locations": [
+    "4355 - Grand Prairie, TX (RX WHS)"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-28T23:00:22.000Z",
+   "pay": "$18/hr",
+   "url": "https://aplyr.ai/jobs/44f7f4761f1b/1st-shift-security-officer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
   },
   "mgmresorts.com::it operations center l2 engineer": {
    "id": "56ef8da617ac",
@@ -267,6 +1160,21 @@
    "url": "https://aplyr.ai/jobs/30b709ce0457/formulation-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-12-27"
   },
+  "pjm.com::engineer i ii": {
+   "id": "ba13eb850cfd",
+   "company": "PJM",
+   "companyUrl": "https://aplyr.ai/companies/pjm?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Engineer I (II)",
+   "locations": [
+    "Audubon, PA (Hybrid)"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-27",
+   "added": "2026-12-28T23:47:08.000Z",
+   "url": "https://aplyr.ai/jobs/ba13eb850cfd/engineer-i-ii?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-29"
+  },
   "tcenergy.com::pipe integrity geohazard engineer": {
    "id": "61f6e7e225b9",
    "company": "TC Energy",
@@ -284,22 +1192,6 @@
    "posted": "2026-12-27",
    "added": "2026-12-28T03:42:50.000Z",
    "url": "https://aplyr.ai/jobs/61f6e7e225b9/pipe-integrity-geohazard-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-28"
-  },
-  "ufpi.com::quality control": {
-   "id": "5e3fdab15752",
-   "company": "UFP Industries",
-   "companyUrl": "https://aplyr.ai/companies/ufpi?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Quality Control",
-   "locations": [
-    "Selma, AL"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-27",
-   "added": "2026-12-28T02:43:09.000Z",
-   "url": "https://aplyr.ai/jobs/5e3fdab15752/quality-control?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-28"
   },
@@ -815,24 +1707,6 @@
    "url": "https://aplyr.ai/jobs/84b04743ff3f/services-provider-management-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-12-26"
   },
-  "gd.com::telecommunications analyst ts sci clearance": {
-   "id": "f8fe6710086d",
-   "company": "General Dynamics IT",
-   "companyUrl": "https://aplyr.ai/companies/gd?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Telecommunications Analyst TS/SCI clearance",
-   "locations": [
-    "USA VA Arlington"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-24",
-   "added": "2026-12-24T20:22:35.000Z",
-   "pay": "$95,534–$115,000/yr",
-   "url": "https://aplyr.ai/jobs/f8fe6710086d/telecommunications-analyst-tssci-clearance?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "noSponsorship": true,
-   "usCitizenship": true,
-   "firstSeen": "2026-12-26"
-  },
   "northropgrumman.com::manufacturing engineer": {
    "id": "f1fad43ae06d",
    "company": "Northrop Grumman",
@@ -910,22 +1784,6 @@
    "pay": "$85.2k–$162.5k/yr",
    "url": "https://aplyr.ai/jobs/3a7fc91412e2/test-collateral-module-module-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-12-24"
-  },
-  "highmark.com::associate software engineer": {
-   "id": "4284f7ff9a3a",
-   "company": "Highmark Health",
-   "companyUrl": "https://aplyr.ai/companies/highmark?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Associate Software Engineer",
-   "locations": [
-    "PA, Working at Home - Pennsylvania"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-23",
-   "added": "2026-12-23T23:54:10.000Z",
-   "pay": "$68.4k/yr",
-   "url": "https://aplyr.ai/jobs/4284f7ff9a3a/associate-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-12-24"
   },
   "astreya.com::desk side services engineer": {
@@ -1044,6 +1902,23 @@
    "url": "https://aplyr.ai/jobs/8918b4a6f1ea/systems-integrationtest-engineer-asc-e1?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-09"
+  },
+  "alarm.com::support operations associate technical support": {
+   "id": "c40856f3ab2b",
+   "company": "Alarm.com",
+   "companyUrl": "https://aplyr.ai/companies/alarm?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Support Operations Associate – Technical Support",
+   "locations": [
+    "Carrollton, TX"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-23",
+   "added": "2026-12-24T05:00:39.000Z",
+   "pay": "$20–$25/hr",
+   "url": "https://aplyr.ai/jobs/c40856f3ab2b/support-operations-associate-technical-support?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
   },
   "rtx.com::electrical engineer i onsite": {
    "id": "28f98d07e5e7",
@@ -2940,23 +3815,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-23"
   },
-  "xcelenergy.com::associate it portfolio analyst": {
-   "id": "f0b0d7a93795",
-   "company": "Xcel Energy",
-   "companyUrl": "https://aplyr.ai/companies/xcelenergy?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Associate IT Portfolio Analyst",
-   "locations": [
-    "Roseville, MN, 55113"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-22",
-   "added": "2026-12-22T20:22:43.000Z",
-   "pay": "$64,100–$90,967/yr",
-   "url": "https://aplyr.ai/jobs/f0b0d7a93795/associate-it-portfolio-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-23"
-  },
   "moog.com::associate mechatronics engineer": {
    "id": "bf165993434b",
    "company": "Moog",
@@ -3935,23 +4793,6 @@
    "noSponsorship": true,
    "firstSeen": "2026-12-26"
   },
-  "regeneron.com::process development engineer i": {
-   "id": "bd3090000553",
-   "company": "Regeneron",
-   "companyUrl": "https://aplyr.ai/companies/regeneron?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Process Development Engineer I",
-   "locations": [
-    "TARRYTOWN"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-12-21",
-   "added": "2026-12-22T16:44:27.000Z",
-   "pay": "$81.9k–$133.7k/yr",
-   "url": "https://aplyr.ai/jobs/bd3090000553/process-development-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-26"
-  },
   "amgen.com::engineer i": {
    "id": "19294caffc64",
    "company": "Amgen",
@@ -4573,23 +5414,6 @@
    "url": "https://aplyr.ai/jobs/9ba976f27fda/firmware-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-23"
-  },
-  "intel.com::class test equipment engineer": {
-   "id": "4d6b7d5cfa25",
-   "company": "Intel",
-   "companyUrl": "https://aplyr.ai/companies/intel?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Class Test Equipment Engineer",
-   "locations": [
-    "US, Arizona, Phoenix"
-   ],
-   "level": "Junior",
-   "section": "hw",
-   "posted": "2026-12-21",
-   "added": "2026-12-22T19:26:13.000Z",
-   "pay": "$99,030–$139,810/yr",
-   "url": "https://aplyr.ai/jobs/4d6b7d5cfa25/class-test-equipment-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-26"
   },
   "unisys.com::system engineer incident response support team": {
    "id": "9db43416f6e4",
@@ -8931,26 +9755,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-26"
   },
-  "gtigrows.com::asset protection specialist part time": {
-   "id": "5e5cc31ad100",
-   "company": "Green Thumb Industries (RISE Dispensaries)",
-   "companyUrl": "https://aplyr.ai/companies/gtigrows?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Asset Protection Specialist (Part Time)",
-   "locations": [
-    "Bethesda, Maryland",
-    "Silver Spring, Maryland",
-    "Pasadena, California",
-    "Hanover, Pennsylvania",
-    "Lancaster, Pennsylvania",
-    "Reno, Nevada"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-16",
-   "added": "2026-12-17T06:00:42.000Z",
-   "url": "https://aplyr.ai/jobs/5e5cc31ad100/asset-protection-specialist-part-time?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-11-09"
-  },
   "abbvie.com::engineer manufacturing": {
    "id": "f3775494ab9c",
    "company": "AbbVie",
@@ -11128,22 +11932,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-20"
   },
-  "cookchildrens.org::security officer": {
-   "id": "7b3484378670",
-   "company": "Cook Children's",
-   "companyUrl": "https://aplyr.ai/companies/cookchildrens?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Security Officer",
-   "locations": [
-    "Fort Worth, TX"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-15",
-   "added": "2026-12-16T01:47:57.000Z",
-   "url": "https://aplyr.ai/jobs/7b3484378670/security-officer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-21"
-  },
   "stormontvail.org::security officer security ft night": {
    "id": "bf8cf3fb0b67",
    "company": "Stormont Vail Health",
@@ -12334,22 +13122,6 @@
    "url": "https://aplyr.ai/jobs/4f861d73bd80/flight-dynamics-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-20"
-  },
-  "solvenergy.com::epc project engineer cleburne tx": {
-   "id": "a59aba748e75",
-   "company": "SOLV Energy",
-   "companyUrl": "https://aplyr.ai/companies/solvenergy?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "EPC Project Engineer (Cleburne, TX)",
-   "locations": [
-    "Cleburn, TX"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-12-14",
-   "added": "2026-12-15T02:52:32.000Z",
-   "pay": "$72k–$90k/yr",
-   "url": "https://aplyr.ai/jobs/a59aba748e75/epc-project-engineer-cleburne-tx?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-12-18"
   },
   "fticonsulting.com::consultant privacy engineer forensic litigation consulting": {
    "id": "ebaf69fb15a3",
@@ -13601,21 +14373,6 @@
    "url": "https://aplyr.ai/jobs/50ea6cdfb03a/field-service-engineer-1?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "noSponsorship": true,
    "firstSeen": "2026-11-09"
-  },
-  "duke-energy.com::engineer i or engineer ii transmission protection controls": {
-   "id": "d341f4b19306",
-   "company": "Duke Energy",
-   "companyUrl": "https://aplyr.ai/companies/duke-energy?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Engineer I or Engineer II (Transmission Protection & Controls)",
-   "locations": [
-    "Plainfield, IN"
-   ],
-   "level": "Junior",
-   "section": "hw",
-   "posted": "2026-12-11",
-   "added": "2026-12-11T20:30:59.000Z",
-   "url": "https://aplyr.ai/jobs/d341f4b19306/engineer-i-or-engineer-ii-transmission-protection-controls?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-12-12"
   },
   "qualcomm.com::cad software engineer": {
    "id": "37d9d2b998f8",
@@ -16795,23 +17552,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-11"
   },
-  "global.abb::process quality engineer": {
-   "id": "612a9b473865",
-   "company": "ABB",
-   "companyUrl": "https://aplyr.ai/companies/global?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Process Quality Engineer",
-   "locations": [
-    "USA, MS, Senatobia"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-08",
-   "added": "2026-12-08T07:19:02.000Z",
-   "pay": "$68,600–$109,760/yr",
-   "url": "https://aplyr.ai/jobs/612a9b473865/process-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-13"
-  },
   "ttm.com::electrical engineer i": {
    "id": "b3c0cd813123",
    "company": "TTM Technologies",
@@ -17675,22 +18415,6 @@
    "url": "https://aplyr.ai/jobs/33f4b1b243cb/thermal-hydraulics-and-safety-analysis-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "noSponsorship": true,
    "firstSeen": "2026-12-09"
-  },
-  "boeing.com::associate or experienced software engineer developer": {
-   "id": "5bb5a57440c9",
-   "company": "Boeing",
-   "companyUrl": "https://aplyr.ai/companies/boeing?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Associate or Experienced Software Engineer–Developer",
-   "locations": [
-    "USA - Huntsville, AL"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-07",
-   "added": "2026-12-07T18:51:51.000Z",
-   "url": "https://aplyr.ai/jobs/5bb5a57440c9/associate-or-experienced-software-engineerdeveloper?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-12"
   },
   "spacex.com::quality systems engineer": {
    "id": "205f33dd81ed",
@@ -19361,6 +20085,23 @@
    "url": "https://aplyr.ai/jobs/f3e752120744/industrial-progress-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-11-13"
   },
+  "spacex.com::software engineer unified billing": {
+   "id": "951783dc8695",
+   "company": "SpaceX",
+   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Software Engineer, Unified Billing",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-04T07:31:25.000Z",
+   "pay": "$140k–$225k/yr",
+   "url": "https://aplyr.ai/jobs/951783dc8695/software-engineer-unified-billing?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-29"
+  },
   "abbvie.com::engineer automation": {
    "id": "81276392a260",
    "company": "AbbVie",
@@ -19577,6 +20318,21 @@
    "url": "https://aplyr.ai/jobs/9c70814f8f02/data-center-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "freseniusmedicalcare.com::associate support tech": {
+   "id": "4000c4bd5bcc",
+   "company": "Fresenius Medical Care",
+   "companyUrl": "https://aplyr.ai/companies/freseniusmedicalcare?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Associate Support Tech",
+   "locations": [
+    "Waltham, MA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-03T19:14:12.000Z",
+   "url": "https://aplyr.ai/jobs/4000c4bd5bcc/associate-support-tech?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-14"
   },
   "boeing.com::associate or mid level technical analyst structural analysis": {
    "id": "e4ffc66a1a6e",
@@ -20185,6 +20941,23 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-12"
   },
+  "acushnetholdingscorp.com::associate product developer": {
+   "id": "fc60208c8e4d",
+   "company": "Acushnet Holdings",
+   "companyUrl": "https://aplyr.ai/companies/acushnetholdingscorp?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Associate Product Developer",
+   "locations": [
+    "Fairhaven, Massachusetts"
+   ],
+   "level": "Junior",
+   "section": "pm",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T06:45:25.000Z",
+   "pay": "$78,831–$98,486/yr",
+   "url": "https://aplyr.ai/jobs/fc60208c8e4d/associate-product-developer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "intel.com::ocotillo technology fabrication module engineer": {
    "id": "61e01118f95a",
    "company": "Intel",
@@ -20217,23 +20990,6 @@
    "pay": "$19–$27.55/hr",
    "url": "https://aplyr.ai/jobs/ebce89cce609/patrol-officer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-12-14"
-  },
-  "acushnetholdingscorp.com::associate product developer": {
-   "id": "fc60208c8e4d",
-   "company": "Acushnet Holdings",
-   "companyUrl": "https://aplyr.ai/companies/acushnetholdingscorp?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Associate Product Developer",
-   "locations": [
-    "Fairhaven, Massachusetts"
-   ],
-   "level": "Junior",
-   "section": "pm",
-   "posted": "2026-12-03",
-   "added": "2026-12-05T06:45:25.000Z",
-   "pay": "$78,831–$98,486/yr",
-   "url": "https://aplyr.ai/jobs/fc60208c8e4d/associate-product-developer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-05"
   },
   "jeffersonhealth.org::security officer per diem rotating jefferson cherry hill": {
    "id": "7a5ceb6f0030",
@@ -24007,23 +24763,6 @@
    "pay": "$37.03/hr",
    "url": "https://aplyr.ai/jobs/2d6df117e863/field-engineering-designer-i-hybrid-schedule?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "noSponsorship": true,
-   "firstSeen": "2026-11-24"
-  },
-  "centene.com::operator i global security operations center": {
-   "id": "01d4d49d9802",
-   "company": "Centene",
-   "companyUrl": "https://aplyr.ai/companies/centene?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Operator I, Global Security Operations Center",
-   "locations": [
-    "Clayton - 7711 Carondelet Ave (Corporate) (10040)"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-24",
-   "added": "2026-11-24T18:00:54.000Z",
-   "pay": "$19.43–$32.98/hr",
-   "url": "https://aplyr.ai/jobs/01d4d49d9802/operator-i-global-security-operations-center?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
    "firstSeen": "2026-11-24"
   },
   "3m.com::product engineer": {
@@ -34561,7 +35300,7 @@
    "companyUrl": "https://aplyr.ai/companies/horizon3?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
    "title": "Federal IT Enterprise Services Administrator",
    "locations": [
-    "US, Remote"
+    "Remote"
    ],
    "remote": true,
    "level": "Junior",
@@ -36273,23 +37012,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-16"
   },
-  "spacex.com::launch engineer control flight operations falcon launch ops": {
-   "id": "eebe99d42f1b",
-   "company": "SpaceX",
-   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Launch Engineer, Control & Flight Operations (Falcon Launch Ops)",
-   "locations": [
-    "Vandenberg, CA"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-10-28",
-   "added": "2026-10-29T07:31:02.000Z",
-   "pay": "$100k–$160k/yr",
-   "url": "https://aplyr.ai/jobs/eebe99d42f1b/launch-engineer-control-flight-operations-falcon-launch-ops?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-09"
-  },
   "keeleyconstruction.com::project engineer may 2027 grad": {
    "id": "201b9c8b48f7",
    "company": "Keeley Construction",
@@ -36612,6 +37334,23 @@
    "url": "https://aplyr.ai/jobs/94112deaaddb/program-client-services-business-analyst-state-national?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "noSponsorship": true,
    "firstSeen": "2026-11-13"
+  },
+  "caterpillar.com::industrial painter 2nd 3rd shift": {
+   "id": "af808290b0bd",
+   "company": "Caterpillar",
+   "companyUrl": "https://aplyr.ai/companies/caterpillar?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Industrial Painter (2nd & 3rd Shift)",
+   "locations": [
+    "Brooklyn Park, Minnesota"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-10-28",
+   "added": "2026-10-29T09:00:08.000Z",
+   "pay": "$25.73–$33.08/hr",
+   "url": "https://aplyr.ai/jobs/af808290b0bd/industrial-painter-2nd-3rd-shift?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-09"
   },
   "nvidia.com::formal verification engineer new college grad 2027": {
    "id": "71f43bffa936",
@@ -37413,23 +38152,6 @@
    "posted": "2026-10-27",
    "added": "2026-10-27T07:31:04.000Z",
    "url": "https://aplyr.ai/jobs/b68e1ff2ab12/avionics-build-specialist-starship?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
-  "spacex.com::automation controls engineer facilities": {
-   "id": "a94104abd7c6",
-   "company": "SpaceX",
-   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Automation & Controls Engineer (Facilities)",
-   "locations": [
-    "Hawthorne, CA"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-10-27",
-   "added": "2026-10-27T07:31:04.000Z",
-   "pay": "$100k–$160k/yr",
-   "url": "https://aplyr.ai/jobs/a94104abd7c6/automation-controls-engineer-facilities?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-10"
   },
@@ -38833,23 +39555,6 @@
    "url": "https://aplyr.ai/jobs/8fd3f81eec46/project-engineer-quality-1?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "noSponsorship": true,
    "firstSeen": "2026-11-10"
-  },
-  "micron.com::new college grad process engineer diffusion implant rapid thermal process": {
-   "id": "6f0068c3f258",
-   "company": "Micron",
-   "companyUrl": "https://aplyr.ai/companies/micron?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "New College Grad Process Engineer – Diffusion/Implant/Rapid Thermal Process",
-   "locations": [
-    "Manassas, VA - Fab 6"
-   ],
-   "level": "New grad",
-   "section": "eng",
-   "posted": "2026-10-20",
-   "added": "2026-10-20T18:20:46.000Z",
-   "pay": "$74k–$183k/yr",
-   "url": "https://aplyr.ai/jobs/6f0068c3f258/new-college-grad-process-engineer-diffusionimplantrapid-thermal-process?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-09"
   },
   "pci.com::qms investigator i": {
    "id": "2fdc57c77554",
@@ -42831,22 +43536,6 @@
    "posted": "2026-09-30",
    "added": "2026-10-02T09:01:16.000Z",
    "url": "https://aplyr.ai/jobs/2fad3fafad08/sdet?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-11-10"
-  },
-  "kla.com::semiconductor field service engineer": {
-   "id": "ea489de4bd37",
-   "company": "KLA Corporation",
-   "companyUrl": "https://aplyr.ai/companies/kla?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Semiconductor Field Service Engineer",
-   "locations": [
-    "Boise, ID"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-09-30",
-   "added": "2026-07-14T07:45:54.000Z",
-   "url": "https://aplyr.ai/jobs/ea489de4bd37/semiconductor-field-service-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
    "firstSeen": "2026-11-10"
   },
   "globusmedical.com::associate software engineer": {
@@ -50238,40 +50927,6 @@
    "url": "https://aplyr.ai/jobs/89cccdef8bd8/backend-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-11-10"
   },
-  "spacex.com::electrical engineer facilities": {
-   "id": "7feed456e1a9",
-   "company": "SpaceX",
-   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Electrical Engineer (Facilities)",
-   "locations": [
-    "Hawthorne, CA"
-   ],
-   "level": "Junior",
-   "section": "hw",
-   "posted": "2026-08-06",
-   "added": "2026-09-17T07:31:04.000Z",
-   "pay": "$105k–$170k/yr",
-   "url": "https://aplyr.ai/jobs/7feed456e1a9/electrical-engineer-facilities?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
-  "spacex.com::fire protection engineer": {
-   "id": "9fe5ebac0b83",
-   "company": "SpaceX",
-   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Fire Protection Engineer",
-   "locations": [
-    "Hawthorne, CA"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-08-05",
-   "added": "2026-09-17T07:31:04.000Z",
-   "pay": "$100k–$160k/yr",
-   "url": "https://aplyr.ai/jobs/9fe5ebac0b83/fire-protection-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
   "spacex.com::supply chain planner pcb starlink": {
    "id": "68aa5e2dbbf1",
    "company": "SpaceX",
@@ -50431,22 +51086,6 @@
    "added": "2026-09-17T07:31:04.000Z",
    "pay": "$100k–$160k/yr",
    "url": "https://aplyr.ai/jobs/ea415ada301b/mechanical-design-engineer-falcon?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
-  "spacex.com::materials engineer starlink": {
-   "id": "b3428bcff715",
-   "company": "SpaceX",
-   "companyUrl": "https://aplyr.ai/companies/spacex?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Materials Engineer (Starlink)",
-   "locations": [
-    "Bastrop, TX"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-08-05",
-   "added": "2026-09-17T07:31:04.000Z",
-   "url": "https://aplyr.ai/jobs/b3428bcff715/materials-engineer-starlink?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-10"
   },
@@ -50661,6 +51300,218 @@
    "added": "2026-10-17T22:44:43.000Z",
    "url": "https://aplyr.ai/jobs/7bb9cbe07934/it-service-delivery-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-11-10"
+  }
+ },
+ "closed": {
+  "rochesterregional.org::safety and security officer trainee newark wayne community hospital security full time evenings nights weekends as required": {
+   "id": "f1885766771a",
+   "company": "Rochester Regional Health",
+   "companyUrl": "https://aplyr.ai/companies/rochesterregional?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Safety and Security Officer Trainee - Newark-Wayne Community Hospital, Security (Full-Time, Evenings/Nights, Weekends as required)",
+   "locations": [
+    "Newark-Wayne Community Hospital"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-28",
+   "added": "2026-12-28T23:14:30.000Z",
+   "url": "https://aplyr.ai/jobs/f1885766771a/safety-and-security-officer-trainee-newark-wayne-community-hospital-security-ful?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-28",
+   "closedAt": "2026-12-29"
+  },
+  "gd.com::telecommunications analyst ts sci clearance": {
+   "id": "f8fe6710086d",
+   "company": "General Dynamics IT",
+   "companyUrl": "https://aplyr.ai/companies/gd?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Telecommunications Analyst TS/SCI clearance",
+   "locations": [
+    "USA VA Arlington"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-24",
+   "added": "2026-12-24T20:22:35.000Z",
+   "pay": "$95,534–$115,000/yr",
+   "url": "https://aplyr.ai/jobs/f8fe6710086d/telecommunications-analyst-tssci-clearance?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "noSponsorship": true,
+   "usCitizenship": true,
+   "firstSeen": "2026-12-26",
+   "closedAt": "2026-12-29"
+  },
+  "highmark.com::associate software engineer": {
+   "id": "4284f7ff9a3a",
+   "company": "Highmark Health",
+   "companyUrl": "https://aplyr.ai/companies/highmark?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Associate Software Engineer",
+   "locations": [
+    "PA, Working at Home - Pennsylvania"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-23",
+   "added": "2026-12-23T23:54:10.000Z",
+   "pay": "$68.4k/yr",
+   "url": "https://aplyr.ai/jobs/4284f7ff9a3a/associate-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-24",
+   "closedAt": "2026-12-29"
+  },
+  "xcelenergy.com::associate it portfolio analyst": {
+   "id": "f0b0d7a93795",
+   "company": "Xcel Energy",
+   "companyUrl": "https://aplyr.ai/companies/xcelenergy?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Associate IT Portfolio Analyst",
+   "locations": [
+    "Roseville, MN, 55113"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-22",
+   "added": "2026-12-22T20:22:43.000Z",
+   "pay": "$64,100–$90,967/yr",
+   "url": "https://aplyr.ai/jobs/f0b0d7a93795/associate-it-portfolio-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-23",
+   "closedAt": "2026-12-29"
+  },
+  "regeneron.com::process development engineer i": {
+   "id": "bd3090000553",
+   "company": "Regeneron",
+   "companyUrl": "https://aplyr.ai/companies/regeneron?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Process Development Engineer I",
+   "locations": [
+    "TARRYTOWN"
+   ],
+   "level": "Junior",
+   "section": "eng",
+   "posted": "2026-12-21",
+   "added": "2026-12-22T16:44:27.000Z",
+   "pay": "$81.9k–$133.7k/yr",
+   "url": "https://aplyr.ai/jobs/bd3090000553/process-development-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-26",
+   "closedAt": "2026-12-29"
+  },
+  "intel.com::class test equipment engineer": {
+   "id": "4d6b7d5cfa25",
+   "company": "Intel",
+   "companyUrl": "https://aplyr.ai/companies/intel?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Class Test Equipment Engineer",
+   "locations": [
+    "US, Arizona, Phoenix"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-12-21",
+   "added": "2026-12-22T19:26:13.000Z",
+   "pay": "$99,030–$139,810/yr",
+   "url": "https://aplyr.ai/jobs/4d6b7d5cfa25/class-test-equipment-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-26",
+   "closedAt": "2026-12-29"
+  },
+  "cookchildrens.org::security officer": {
+   "id": "7b3484378670",
+   "company": "Cook Children's",
+   "companyUrl": "https://aplyr.ai/companies/cookchildrens?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Security Officer",
+   "locations": [
+    "Fort Worth, TX"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-15",
+   "added": "2026-12-16T01:47:57.000Z",
+   "url": "https://aplyr.ai/jobs/7b3484378670/security-officer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-21",
+   "closedAt": "2026-12-29"
+  },
+  "duke-energy.com::engineer i or engineer ii transmission protection controls": {
+   "id": "d341f4b19306",
+   "company": "Duke Energy",
+   "companyUrl": "https://aplyr.ai/companies/duke-energy?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Engineer I or Engineer II (Transmission Protection & Controls)",
+   "locations": [
+    "Plainfield, IN"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-12-11",
+   "added": "2026-12-11T20:30:59.000Z",
+   "url": "https://aplyr.ai/jobs/d341f4b19306/engineer-i-or-engineer-ii-transmission-protection-controls?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "firstSeen": "2026-12-12",
+   "closedAt": "2026-12-29"
+  },
+  "global.abb::process quality engineer": {
+   "id": "612a9b473865",
+   "company": "ABB",
+   "companyUrl": "https://aplyr.ai/companies/global?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Process Quality Engineer",
+   "locations": [
+    "USA, MS, Senatobia"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-08",
+   "added": "2026-12-08T07:19:02.000Z",
+   "pay": "$68,600–$109,760/yr",
+   "url": "https://aplyr.ai/jobs/612a9b473865/process-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-13",
+   "closedAt": "2026-12-29"
+  },
+  "boeing.com::associate or experienced software engineer developer": {
+   "id": "5bb5a57440c9",
+   "company": "Boeing",
+   "companyUrl": "https://aplyr.ai/companies/boeing?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Associate or Experienced Software Engineer–Developer",
+   "locations": [
+    "USA - Huntsville, AL"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-07",
+   "added": "2026-12-07T18:51:51.000Z",
+   "url": "https://aplyr.ai/jobs/5bb5a57440c9/associate-or-experienced-software-engineerdeveloper?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-12",
+   "closedAt": "2026-12-29"
+  },
+  "centene.com::operator i global security operations center": {
+   "id": "01d4d49d9802",
+   "company": "Centene",
+   "companyUrl": "https://aplyr.ai/companies/centene?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "Operator I, Global Security Operations Center",
+   "locations": [
+    "Clayton - 7711 Carondelet Ave (Corporate) (10040)"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-24",
+   "added": "2026-11-24T18:00:54.000Z",
+   "pay": "$19.43–$32.98/hr",
+   "url": "https://aplyr.ai/jobs/01d4d49d9802/operator-i-global-security-operations-center?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-24",
+   "closedAt": "2026-12-29"
+  },
+  "micron.com::new college grad process engineer diffusion implant rapid thermal process": {
+   "id": "6f0068c3f258",
+   "company": "Micron",
+   "companyUrl": "https://aplyr.ai/companies/micron?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
+   "title": "New College Grad Process Engineer – Diffusion/Implant/Rapid Thermal Process",
+   "locations": [
+    "Manassas, VA - Fab 6"
+   ],
+   "level": "New grad",
+   "section": "eng",
+   "posted": "2026-10-20",
+   "added": "2026-10-20T18:20:46.000Z",
+   "pay": "$74k–$183k/yr",
+   "url": "https://aplyr.ai/jobs/6f0068c3f258/new-college-grad-process-engineer-diffusionimplantrapid-thermal-process?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-09",
+   "closedAt": "2026-12-29"
   },
   "spacex.com::thermal engineer falcon dragon starfall": {
    "id": "f423ed87c631",
@@ -50677,7 +51528,8 @@
    "pay": "$100k–$140k/yr",
    "url": "https://aplyr.ai/jobs/f423ed87c631/thermal-engineer-falcon-dragon-starfall?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-29"
   },
   "spacex.com::gnc engineer starfall": {
    "id": "49cfe1954583",
@@ -50694,7 +51546,8 @@
    "pay": "$125k–$175k/yr",
    "url": "https://aplyr.ai/jobs/49cfe1954583/gnc-engineer-starfall?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-29"
   },
   "upriteconstruction.com::project engineer": {
    "id": "45325205837f",
@@ -50709,10 +51562,9 @@
    "posted": "2026-08-01",
    "added": "2026-10-17T09:27:58.000Z",
    "url": "https://aplyr.ai/jobs/45325205837f/project-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-11-10"
-  }
- },
- "closed": {
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-29"
+  },
   "northropgrumman.com::2027 associate systems engineer baltimore md": {
    "id": "fcd062458f19",
    "company": "Northrop Grumman",
@@ -51389,22 +52241,6 @@
    "firstSeen": "2026-12-15",
    "closedAt": "2026-12-27"
   },
-  "freseniusmedicalcare.com::associate support tech": {
-   "id": "4000c4bd5bcc",
-   "company": "Fresenius Medical Care",
-   "companyUrl": "https://aplyr.ai/companies/freseniusmedicalcare?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Associate Support Tech",
-   "locations": [
-    "Waltham, MA"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-03",
-   "added": "2026-12-03T19:14:12.000Z",
-   "url": "https://aplyr.ai/jobs/4000c4bd5bcc/associate-support-tech?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-12-14",
-   "closedAt": "2026-12-27"
-  },
   "qualcomm.com::engineer reliability": {
    "id": "50a8d38ba7ab",
    "company": "Qualcomm",
@@ -51494,24 +52330,6 @@
    "url": "https://aplyr.ai/jobs/707b782230c1/electrical-hardware-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "noSponsorship": true,
    "firstSeen": "2026-11-16",
-   "closedAt": "2026-12-27"
-  },
-  "caterpillar.com::industrial painter 2nd 3rd shift": {
-   "id": "af808290b0bd",
-   "company": "Caterpillar",
-   "companyUrl": "https://aplyr.ai/companies/caterpillar?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Industrial Painter (2nd & 3rd Shift)",
-   "locations": [
-    "Brooklyn Park, Minnesota"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-10-28",
-   "added": "2026-10-29T09:00:08.000Z",
-   "pay": "$25.73–$33.08/hr",
-   "url": "https://aplyr.ai/jobs/af808290b0bd/industrial-painter-2nd-3rd-shift?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-09",
    "closedAt": "2026-12-27"
   },
   "tel.com::field service start up engineer ct": {
@@ -51615,23 +52433,6 @@
    "posted": "2026-12-24",
    "added": "2026-12-24T00:40:04.000Z",
    "url": "https://aplyr.ai/jobs/638fb1d6736d/jr-process-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-24",
-   "closedAt": "2026-12-26"
-  },
-  "concentrix.com::junior cyber investigator": {
-   "id": "fedba4ba071f",
-   "company": "Concentrix",
-   "companyUrl": "https://aplyr.ai/companies/concentrix?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Junior Cyber Investigator",
-   "locations": [
-    "USA, IA, Work-at-Home"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-24",
-   "added": "2026-12-24T00:40:04.000Z",
-   "url": "https://aplyr.ai/jobs/fedba4ba071f/junior-cyber-investigator?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-24",
    "closedAt": "2026-12-26"
@@ -55771,222 +56572,6 @@
    "added": "2026-11-30T22:30:28.000Z",
    "url": "https://aplyr.ai/jobs/5bdd665b1a66/it-field-support-specialist-i?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
    "firstSeen": "2026-12-01",
-   "closedAt": "2026-12-23"
-  },
-  "rtx.com::software engineer i onsite": {
-   "id": "9edc328616d1",
-   "company": "RTX/Raytheon",
-   "companyUrl": "https://aplyr.ai/companies/rtx?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Software Engineer I (Onsite)",
-   "locations": [
-    "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-30",
-   "added": "2026-11-30T19:01:08.000Z",
-   "pay": "$57.2k–$108.8k/yr",
-   "url": "https://aplyr.ai/jobs/9edc328616d1/software-engineer-i-onsite?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-09",
-   "closedAt": "2026-12-23"
-  },
-  "rtx.com::junior network administrator onsite tewksbury ma": {
-   "id": "1f71372c9e65",
-   "company": "RTX/Raytheon",
-   "companyUrl": "https://aplyr.ai/companies/rtx?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Junior Network Administrator, Onsite, Tewksbury, MA",
-   "locations": [
-    "US-MA-TEWKSBURY-TB3 ~ 50 Apple Hill Dr ~ CONCORD BLDG, Tewksbury Tb3 300 Concord"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-30",
-   "added": "2026-11-30T19:01:08.000Z",
-   "pay": "$57.2k–$108.8k/yr",
-   "url": "https://aplyr.ai/jobs/1f71372c9e65/junior-network-administrator-onsite-tewksbury-ma?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-01",
-   "closedAt": "2026-12-23"
-  },
-  "micron.com::new college grad product applications engineer": {
-   "id": "c412b51a616e",
-   "company": "Micron",
-   "companyUrl": "https://aplyr.ai/companies/micron?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "New College Grad - Product Applications Engineer",
-   "locations": [
-    "Boise, ID - Main Site",
-    "San Jose, CA"
-   ],
-   "level": "New grad",
-   "section": "hw",
-   "posted": "2026-11-29",
-   "added": "2026-11-30T07:00:43.000Z",
-   "pay": "$101k–$215k/yr",
-   "url": "https://aplyr.ai/jobs/c412b51a616e/new-college-grad-product-applications-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-12",
-   "closedAt": "2026-12-23"
-  },
-  "xpeng.com::software engineer computing platform new graduate": {
-   "id": "164db8c33f11",
-   "company": "XPENG Motors",
-   "companyUrl": "https://aplyr.ai/companies/xpeng?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Software Engineer - Computing Platform (New Graduate)",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "level": "New grad",
-   "section": "swe",
-   "posted": "2026-11-25",
-   "added": "2026-11-26T08:01:00.000Z",
-   "pay": "$124,091–$210,000/yr",
-   "url": "https://aplyr.ai/jobs/164db8c33f11/software-engineer-computing-platform-new-graduate?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-11-26",
-   "closedAt": "2026-12-23"
-  },
-  "humana.com::big data software engineer": {
-   "id": "041d0f36f652",
-   "company": "Humana",
-   "companyUrl": "https://aplyr.ai/companies/humana?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Big Data Software Engineer",
-   "locations": [
-    "Louisville, KY",
-    "Nashville, TN",
-    "Tampa, FL",
-    "Dallas, TX"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-25",
-   "added": "2026-11-26T05:46:51.000Z",
-   "pay": "$80.9k–$110.3k/yr",
-   "url": "https://aplyr.ai/jobs/041d0f36f652/big-data-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-26",
-   "closedAt": "2026-12-23"
-  },
-  "criticalmass.com::ai operations associate": {
-   "id": "dccd2768feee",
-   "company": "Critical Mass Group",
-   "companyUrl": "https://aplyr.ai/companies/criticalmass?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "AI Operations Associate",
-   "locations": [
-    "Hermosa Beach, CA"
-   ],
-   "level": "Junior",
-   "section": "data",
-   "posted": "2026-11-23",
-   "added": "2026-12-09T05:30:30.000Z",
-   "url": "https://aplyr.ai/jobs/dccd2768feee/ai-operations-associate?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-10",
-   "closedAt": "2026-12-23"
-  },
-  "solidigm.com::customer quality engineer": {
-   "id": "c1d02c84f672",
-   "company": "Solidigm",
-   "companyUrl": "https://aplyr.ai/companies/solidigm?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Customer Quality Engineer",
-   "locations": [
-    "Rancho Cordova"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-20",
-   "added": "2026-11-22T11:03:16.000Z",
-   "pay": "$102,720–$151,600/yr",
-   "url": "https://aplyr.ai/jobs/c1d02c84f672/customer-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-11-22",
-   "closedAt": "2026-12-23"
-  },
-  "monsterenergy.com::quality assurance analyst": {
-   "id": "b8753ae67a2f",
-   "company": "Monster Energy",
-   "companyUrl": "https://aplyr.ai/companies/monsterenergy?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Quality Assurance Analyst",
-   "locations": [
-    "USA - Corona, CA"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-19",
-   "added": "2026-11-20T04:20:21.000Z",
-   "pay": "$86,250–$115,000/yr",
-   "url": "https://aplyr.ai/jobs/b8753ae67a2f/quality-assurance-analyst?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-20",
-   "closedAt": "2026-12-23"
-  },
-  "pci.com::project engineer": {
-   "id": "1fd2d5aaea9b",
-   "company": "PCI Pharma Services",
-   "companyUrl": "https://aplyr.ai/companies/pci?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Project Engineer",
-   "locations": [
-    "Rockford, IL"
-   ],
-   "level": "Junior",
-   "section": "eng",
-   "posted": "2026-11-19",
-   "added": "2026-11-19T23:01:14.000Z",
-   "pay": "$78,000–$82,635/yr",
-   "url": "https://aplyr.ai/jobs/1fd2d5aaea9b/project-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-22",
-   "closedAt": "2026-12-23"
-  },
-  "salt.security::technical support engineer 1 east": {
-   "id": "ad6de5afee9f",
-   "company": "Salt Security",
-   "companyUrl": "https://aplyr.ai/companies/salt?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Technical Support Engineer (1) EAST",
-   "locations": [
-    "USA - EAST"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-18",
-   "added": "2026-11-19T07:16:31.000Z",
-   "url": "https://aplyr.ai/jobs/ad6de5afee9f/technical-support-engineer-1-east?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "firstSeen": "2026-11-19",
-   "closedAt": "2026-12-23"
-  },
-  "boozallen.com::devops engineer": {
-   "id": "81285f227ded",
-   "company": "Booz Allen Hamilton",
-   "companyUrl": "https://aplyr.ai/companies/boozallen?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "DevOps Engineer",
-   "locations": [
-    "McLean, VA",
-    "Arlington, VA"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-18",
-   "added": "2026-11-19T08:45:23.000Z",
-   "pay": "$77.6k–$176k/yr",
-   "url": "https://aplyr.ai/jobs/81285f227ded/devops-engineer?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-22",
-   "closedAt": "2026-12-23"
-  },
-  "unisys.com::associate systems admin": {
-   "id": "82889ce6a13f",
-   "company": "Unisys",
-   "companyUrl": "https://aplyr.ai/companies/unisys?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=company",
-   "title": "Associate Systems Admin",
-   "locations": [
-    "Remote, PA"
-   ],
-   "remote": true,
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-18",
-   "added": "2026-11-18T17:32:19.000Z",
-   "url": "https://aplyr.ai/jobs/82889ce6a13f/associate-systems-admin?utm_source=github&utm_medium=joblist&utm_campaign=new-grad-2027&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-19",
    "closedAt": "2026-12-23"
   }
  }
